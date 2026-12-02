@@ -1,0 +1,6 @@
+setting,mean_pnl,se_pnl,sd_pnl,p5_pnl,mean_edge,mean_inventory_pnl,mean_trades,informed_share_of_trades
+0% informed: best h=1.5,10.2022,0.096,6.7913,-0.5,10.2294,-0.0272,6.82,0.0
+10% informed: best h=1.5,8.0005,0.1022,7.2237,-4.0,10.245,-2.2445,6.83,0.1044
+20% informed: best h=2.0,5.7952,0.0942,6.6624,-5.5,9.9792,-4.184,4.99,0.2435
+30% informed: best h=2.0,4.282,0.0943,6.6676,-7.0,10.2836,-6.0016,5.142,0.3501
+50% informed: best h=2.5,1.4769,0.087,6.1542,-10.0,8.153,-6.6761,3.261,0.5072
